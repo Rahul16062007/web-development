@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+  text-align: center;
+}
+
+.hero {
+  background: #14213d;
+  color: white;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 32px;
+}
+
+.hero p {
+  color: white;
+}
+
+.matches {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 25px;
+}
+
+.matches > div {
+  background: white;
+  color: #222;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ccc;
+}
+
+.matches h2 {
+  color: #14213d;
+}
+
+button {
+  background: orange;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  margin: 10px;
+}
+
+@media (max-width: 700px) {
+  .matches {
+    grid-template-columns: 1fr;
+  }
+}
